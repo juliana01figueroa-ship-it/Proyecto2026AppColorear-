@@ -1,0 +1,51 @@
+﻿<Window x:Class="Proyecto2026AppColorear.Ajustes"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Ajustes" Height="450" Width="500">
+
+    <Grid>
+        <StackPanel Margin="20">
+
+            <TextBlock Text="⚙️ AJUSTES"
+                       FontSize="30"
+                       FontWeight="Bold"
+                       Margin="0,0,0,20"/>
+
+            <CheckBox x:Name="chkMusica"
+                      Content="Activar música"
+                      Margin="0,10"/>
+
+            <CheckBox x:Name="chkModoOscuro"
+                      Content="Modo oscuro"
+                      Margin="0,10"/>
+
+            <TextBlock Text="Tamaño del pincel"/>
+            <ComboBox x:Name="cbPincel" Margin="0,10">
+                <ComboBoxItem Content="Pequeño"/>
+                <ComboBoxItem Content="Mediano"/>
+                <ComboBoxItem Content="Grande"/>
+            </ComboBox>
+
+            <TextBlock Text="Idioma"/>
+            <ComboBox x:Name="cbIdioma" Margin="0,10">
+                <ComboBoxItem Content="Español"/>
+                <ComboBoxItem Content="Inglés"/>
+            </ComboBox>
+
+            <Button x:Name="btnBorrar"
+                    Content="Borrar dibujos guardados"
+                    Click="btnBorrar_Click"
+                    Margin="0,10"/>
+
+            <Button x:Name="btnAcerca"
+                    Content="Acerca de"
+                    Click="btnAcerca_Click"
+                    Margin="0,10"/>
+
+            <Button x:Name="btnGuardar"
+                    Content="Guardar configuración"
+                    Click="btnGuardar_Click"
+                    Margin="0,20"/>
+        </StackPanel>
+    </Grid>
+</Window>
