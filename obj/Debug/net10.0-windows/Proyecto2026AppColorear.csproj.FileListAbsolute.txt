@@ -1,0 +1,5 @@
+C:\Users\DELL-029\source\repos\Proyecto2026AppColorear\obj\Debug\net10.0-windows\Interfaz.g.cs
+C:\Users\DELL-029\source\repos\Proyecto2026AppColorear\obj\Debug\net10.0-windows\PLantillas.g.cs
+C:\Users\DELL-029\source\repos\Proyecto2026AppColorear\obj\Debug\net10.0-windows\App.g.cs
+C:\Users\DELL-029\source\repos\Proyecto2026AppColorear\obj\Debug\net10.0-windows\Proyecto2026AppColorear_MarkupCompile.cache
+C:\Users\DELL-029\source\repos\Proyecto2026AppColorear\obj\Debug\net10.0-windows\Proyecto2026AppColorear_MarkupCompile.lref
